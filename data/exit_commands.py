@@ -1,0 +1,51 @@
+# exit_commands.py
+
+EXIT_WORDS = {
+    # English
+    "exit",
+    "quit",
+    "close",
+    "stop",
+    "bye",
+    "goodbye",
+    "see you",
+    "end",
+    "terminate",
+    "cancel",
+    "finish",
+    "leave",
+    "shut down",
+    "shutdown",
+    "power off",
+
+    # Hindi (English script)
+    "band",
+    "band karo",
+    "band kar do",
+    "ruk",
+    "ruk ja",
+    "ruk jao",
+    "bas",
+    "khatam",
+    "khatam karo",
+    "bahar niklo",
+    "niklo",
+    "alvida",
+    "bye bye",
+    "chal band ho",
+    "band ho",
+
+    # Hindi (Devanagari)
+    "बंद",
+    "बंद करो",
+    "बंद कर दो",
+    "रुक",
+    "रुको",
+    "रुक जाओ",
+    "बस",
+    "खत्म",
+    "खत्म करो",
+    "अलविदा",
+    "बाय",
+    "बाय बाय",
+}
